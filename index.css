@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'myFont';
+  src: url('./src/fonts/firs\ neue.ttf');
+}
+
+@theme {
+  --default-font-family: 'myFont', "san-serif";
+  --blue: #126DFB;
+  --dark-blue:#081635 ;
+  --light-blue:#E0EAFF ;
+}
+
